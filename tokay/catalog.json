@@ -1,14 +1,23 @@
 {
   "version": 1,
-  "actualizado": "2026-12-18",
+  "actualizado": "2026-12-19",
   "base_url": "https://angel-digital-studio.github.io/tokay/",
   "totales": {
-    "fondos": 88,
-    "movimiento": 51,
-    "tonos_llamada": 84,
-    "notificaciones": 68
+    "fondos": 90,
+    "movimiento": 52,
+    "tonos_llamada": 86,
+    "notificaciones": 70
   },
   "items": [
+    {
+      "id": "fondo-animales-16-ajolote-lago",
+      "nombre": "Ajolote rosado en el lago",
+      "categoria": "Animales",
+      "tipo": "fondo",
+      "url": "assets/fondos/animales-16-ajolote-lago.jpg",
+      "miniatura": "assets/fondos/animales-16-ajolote-lago.jpg",
+      "tamano_bytes": 586594
+    },
     {
       "id": "fondo-naturaleza-13-arcoiris-canon",
       "nombre": "Arcoíris sobre cañón rojo",
@@ -622,6 +631,15 @@
       "tamano_bytes": 388410
     },
     {
+      "id": "fondo-mexico-3-piramide-amanecer",
+      "nombre": "Pirámide al amanecer",
+      "categoria": "México",
+      "tipo": "fondo",
+      "url": "assets/fondos/mexico-3-piramide-amanecer.jpg",
+      "miniatura": "assets/fondos/mexico-3-piramide-amanecer.jpg",
+      "tamano_bytes": 608617
+    },
+    {
       "id": "fondo-espacio-3-planeta",
       "nombre": "Planeta con anillos",
       "categoria": "Espacio",
@@ -809,6 +827,16 @@
       "url": "assets/movimiento/abejas-lavanda.mp4",
       "miniatura": "assets/movimiento/abejas-lavanda.jpg",
       "tamano_bytes": 8027014,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-ajolote-nadando-burbujas",
+      "nombre": "Ajolote nadando entre burbujas",
+      "categoria": "Caricaturas",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/ajolote-nadando-burbujas.mp4",
+      "miniatura": "assets/movimiento/ajolote-nadando-burbujas.jpg",
+      "tamano_bytes": 1555709,
       "duracion_seg": 10.0
     },
     {
@@ -1330,6 +1358,16 @@
       "miniatura": null,
       "tamano_bytes": 439737,
       "duracion_seg": 27.4
+    },
+    {
+      "id": "tono-electronica-27-amanecer-de-neon",
+      "nombre": "Amanecer de neón",
+      "categoria": "Electrónica",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/electronica-27-amanecer-de-neon.mp3",
+      "miniatura": null,
+      "tamano_bytes": 384984,
+      "duracion_seg": 24.0
     },
     {
       "id": "tono-naturaleza-5-amanecer-en-el-campo",
@@ -2042,6 +2080,16 @@
       "duracion_seg": 20.0
     },
     {
+      "id": "tono-clasico-17-vals-de-la-brisa",
+      "nombre": "Vals de la brisa",
+      "categoria": "Clásico",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/clasico-17-vals-de-la-brisa.mp3",
+      "miniatura": null,
+      "tamano_bytes": 361160,
+      "duracion_seg": 22.5
+    },
+    {
       "id": "tono-clasico-11-vals-de-la-luna",
       "nombre": "Vals de la luna",
       "categoria": "Clásico",
@@ -2180,6 +2228,16 @@
       "miniatura": null,
       "tamano_bytes": 48945,
       "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-70-arpa-de-luna",
+      "nombre": "Arpa de luna",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-70-arpa-de-luna.mp3",
+      "miniatura": null,
+      "tamano_bytes": 68171,
+      "duracion_seg": 4.2
     },
     {
       "id": "notif-notificaciones-20-arpa-magica",
@@ -2800,6 +2858,16 @@
       "miniatura": null,
       "tamano_bytes": 48945,
       "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-69-tintineo-de-cristal",
+      "nombre": "Tintineo de cristal",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-69-tintineo-de-cristal.mp3",
+      "miniatura": null,
+      "tamano_bytes": 52288,
+      "duracion_seg": 3.2
     },
     {
       "id": "notif-notificaciones-29-trineo-magico",

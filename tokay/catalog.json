@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "actualizado": "2026-12-19",
+  "actualizado": "2026-12-20",
   "base_url": "https://angel-digital-studio.github.io/tokay/",
   "totales": {
-    "fondos": 90,
-    "movimiento": 52,
-    "tonos_llamada": 86,
-    "notificaciones": 70
+    "fondos": 92,
+    "movimiento": 53,
+    "tonos_llamada": 88,
+    "notificaciones": 72
   },
   "items": [
     {
@@ -370,6 +370,15 @@
       "tamano_bytes": 550500
     },
     {
+      "id": "fondo-animales-17-flamenco-laguna",
+      "nombre": "Flamenco rosado en la laguna",
+      "categoria": "Animales",
+      "tipo": "fondo",
+      "url": "assets/fondos/animales-17-flamenco-laguna.jpg",
+      "miniatura": "assets/fondos/animales-17-flamenco-laguna.jpg",
+      "tamano_bytes": 484908
+    },
+    {
       "id": "fondo-espacio-9-galaxia-espiral",
       "nombre": "Galaxia espiral sobre mar de nubes",
       "categoria": "Espacio",
@@ -656,6 +665,15 @@
       "url": "assets/fondos/naturaleza-2.jpg",
       "miniatura": "assets/fondos/naturaleza-2.jpg",
       "tamano_bytes": 846528
+    },
+    {
+      "id": "fondo-navidad-2-posada-faroles",
+      "nombre": "Posada con faroles y piñata",
+      "categoria": "Navidad",
+      "tipo": "fondo",
+      "url": "assets/fondos/navidad-2-posada-faroles.jpg",
+      "miniatura": "assets/fondos/navidad-2-posada-faroles.jpg",
+      "tamano_bytes": 845019
     },
     {
       "id": "fondo-mexico-1-pueblo-magico",
@@ -1260,6 +1278,16 @@
       "duracion_seg": 10.0
     },
     {
+      "id": "mov-renito-navidad-luces",
+      "nombre": "Renito navideño entre luces",
+      "categoria": "Caricaturas",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/renito-navidad-luces.mp4",
+      "miniatura": "assets/movimiento/renito-navidad-luces.jpg",
+      "tamano_bytes": 1875173,
+      "duracion_seg": 10.0
+    },
+    {
       "id": "mov-robot-gangster-humo",
       "nombre": "Robot gangster entre humo",
       "categoria": "Caricaturas",
@@ -1468,6 +1496,16 @@
       "miniatura": null,
       "tamano_bytes": 321036,
       "duracion_seg": 20.0
+    },
+    {
+      "id": "tono-divertido-14-baile-del-renito",
+      "nombre": "Baile del renito",
+      "categoria": "Divertido",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/divertido-14-baile-del-renito.mp3",
+      "miniatura": null,
+      "tamano_bytes": 350293,
+      "duracion_seg": 21.8
     },
     {
       "id": "tono-divertido-7-baile-del-robot",
@@ -1808,6 +1846,16 @@
       "miniatura": null,
       "tamano_bytes": 427616,
       "duracion_seg": 26.7
+    },
+    {
+      "id": "tono-relajante-18-luna-de-invierno",
+      "nombre": "Luna de invierno",
+      "categoria": "Relajante",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/relajante-18-luna-de-invierno.mp3",
+      "miniatura": null,
+      "tamano_bytes": 384984,
+      "duracion_seg": 24.0
     },
     {
       "id": "tono-divertido-9-marcha-de-los-pinguinos",
@@ -2450,6 +2498,16 @@
       "duracion_seg": 3.0
     },
     {
+      "id": "notif-notificaciones-71-cascabel-de-posada",
+      "nombre": "Cascabel de posada",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-71-cascabel-de-posada.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
       "id": "notif-notificaciones-33-cascada-de-notas",
       "nombre": "Cascada de notas",
       "categoria": "Notificaciones",
@@ -2568,6 +2626,16 @@
       "miniatura": null,
       "tamano_bytes": 65245,
       "duracion_seg": 4.0
+    },
+    {
+      "id": "notif-notificaciones-72-destello-de-pinata",
+      "nombre": "Destello de piñata",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-72-destello-de-pinata.mp3",
+      "miniatura": null,
+      "tamano_bytes": 58558,
+      "duracion_seg": 3.6
     },
     {
       "id": "notif-notificaciones-1-ding",

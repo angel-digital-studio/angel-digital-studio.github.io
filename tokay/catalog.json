@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "actualizado": "2026-12-20",
+  "actualizado": "2026-12-21",
   "base_url": "https://angel-digital-studio.github.io/tokay/",
   "totales": {
-    "fondos": 92,
-    "movimiento": 53,
-    "tonos_llamada": 88,
-    "notificaciones": 72
+    "fondos": 94,
+    "movimiento": 54,
+    "tonos_llamada": 90,
+    "notificaciones": 74
   },
   "items": [
     {
@@ -487,6 +487,15 @@
       "tamano_bytes": 582669
     },
     {
+      "id": "fondo-espacio-10-luna-solsticio",
+      "nombre": "Luna del solsticio sobre pinos",
+      "categoria": "Espacio",
+      "tipo": "fondo",
+      "url": "assets/fondos/espacio-10-luna-solsticio.jpg",
+      "miniatura": "assets/fondos/espacio-10-luna-solsticio.jpg",
+      "tamano_bytes": 503377
+    },
+    {
       "id": "fondo-espacio-2",
       "nombre": "Luna llena",
       "categoria": "Espacio",
@@ -611,6 +620,15 @@
       "url": "assets/fondos/animales-7-panda-bambu.jpg",
       "miniatura": "assets/fondos/animales-7-panda-bambu.jpg",
       "tamano_bytes": 462933
+    },
+    {
+      "id": "fondo-animales-18-perezoso-selva",
+      "nombre": "Perezoso entre hojas de la selva",
+      "categoria": "Animales",
+      "tipo": "fondo",
+      "url": "assets/fondos/animales-18-perezoso-selva.jpg",
+      "miniatura": "assets/fondos/animales-18-perezoso-selva.jpg",
+      "tamano_bytes": 453617
     },
     {
       "id": "fondo-animales-9-perrito-playa",
@@ -1235,6 +1253,16 @@
       "url": "assets/movimiento/ondas-energia.mp4",
       "miniatura": null,
       "tamano_bytes": 8057136,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-osito-polar-aurora",
+      "nombre": "Osito polar mirando la aurora",
+      "categoria": "Caricaturas",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/osito-polar-aurora.mp4",
+      "miniatura": "assets/movimiento/osito-polar-aurora.jpg",
+      "tamano_bytes": 914923,
       "duracion_seg": 10.0
     },
     {
@@ -2048,6 +2076,16 @@
       "duracion_seg": 22.9
     },
     {
+      "id": "tono-electronica-28-solsticio-de-invierno",
+      "nombre": "Solsticio de invierno",
+      "categoria": "Electrónica",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/electronica-28-solsticio-de-invierno.mp3",
+      "miniatura": null,
+      "tamano_bytes": 412569,
+      "duracion_seg": 25.7
+    },
+    {
       "id": "tono-clasico-7-sonata-amanecer",
       "nombre": "Sonata del amanecer",
       "categoria": "Clásico",
@@ -2216,6 +2254,16 @@
       "miniatura": null,
       "tamano_bytes": 412569,
       "duracion_seg": 25.7
+    },
+    {
+      "id": "tono-clasico-18-vals-del-solsticio",
+      "nombre": "Vals del solsticio",
+      "categoria": "Clásico",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/clasico-18-vals-del-solsticio.mp3",
+      "miniatura": null,
+      "tamano_bytes": 384984,
+      "duracion_seg": 24.0
     },
     {
       "id": "tono-electronica-26-vibra-de-medianoche",
@@ -2418,6 +2466,16 @@
       "duracion_seg": 3.0
     },
     {
+      "id": "notif-notificaciones-73-campana-de-hielo",
+      "nombre": "Campana de hielo",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-73-campana-de-hielo.mp3",
+      "miniatura": null,
+      "tamano_bytes": 52288,
+      "duracion_seg": 3.2
+    },
+    {
       "id": "notif-notificaciones-51-campana-de-invierno",
       "nombre": "Campana de invierno",
       "categoria": "Notificaciones",
@@ -2616,6 +2674,16 @@
       "miniatura": null,
       "tamano_bytes": 48945,
       "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-74-destello-de-escarcha",
+      "nombre": "Destello de escarcha",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-74-destello-de-escarcha.mp3",
+      "miniatura": null,
+      "tamano_bytes": 55632,
+      "duracion_seg": 3.4
     },
     {
       "id": "notif-notificaciones-64-destello-de-luna",

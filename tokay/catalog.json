@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "base_url": "https://angel-digital-studio.github.io/tokay/",
   "totales": {
-    "fondos": 94,
-    "movimiento": 54,
-    "tonos_llamada": 90,
-    "notificaciones": 74
+    "fondos": 96,
+    "movimiento": 55,
+    "tonos_llamada": 92,
+    "notificaciones": 76
   },
   "items": [
     {
@@ -523,6 +523,15 @@
       "tamano_bytes": 204563
     },
     {
+      "id": "fondo-navidad-3-mercado-luces",
+      "nombre": "Mercado navideño con luces",
+      "categoria": "Navidad",
+      "tipo": "fondo",
+      "url": "assets/fondos/navidad-3-mercado-luces.jpg",
+      "miniatura": "assets/fondos/navidad-3-mercado-luces.jpg",
+      "tamano_bytes": 643426
+    },
+    {
       "id": "fondo-ciudad-nocturna-2-mercado-faroles",
       "nombre": "Mercado nocturno con faroles",
       "categoria": "Ciudad nocturna",
@@ -620,6 +629,15 @@
       "url": "assets/fondos/animales-7-panda-bambu.jpg",
       "miniatura": "assets/fondos/animales-7-panda-bambu.jpg",
       "tamano_bytes": 462933
+    },
+    {
+      "id": "fondo-animales-19-pavo-real-jardin",
+      "nombre": "Pavo real en el jardín",
+      "categoria": "Animales",
+      "tipo": "fondo",
+      "url": "assets/fondos/animales-19-pavo-real-jardin.jpg",
+      "miniatura": "assets/fondos/animales-19-pavo-real-jardin.jpg",
+      "tamano_bytes": 594088
     },
     {
       "id": "fondo-animales-18-perezoso-selva",
@@ -963,6 +981,16 @@
       "url": "assets/movimiento/colibri-flores.mp4",
       "miniatura": "assets/movimiento/colibri-flores.jpg",
       "tamano_bytes": 1850736,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-conejito-esquiando-pinos",
+      "nombre": "Conejito esquiando entre pinos",
+      "categoria": "Caricaturas",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/conejito-esquiando-pinos.mp4",
+      "miniatura": "assets/movimiento/conejito-esquiando-pinos.jpg",
+      "tamano_bytes": 1450342,
       "duracion_seg": 10.0
     },
     {
@@ -1516,6 +1544,16 @@
       "duracion_seg": 20.0
     },
     {
+      "id": "tono-divertido-15-baile-del-duende",
+      "nombre": "Baile del duende",
+      "categoria": "Divertido",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/divertido-15-baile-del-duende.mp3",
+      "miniatura": null,
+      "tamano_bytes": 408390,
+      "duracion_seg": 25.5
+    },
+    {
       "id": "tono-divertido-12-baile-del-pinguino",
       "nombre": "Baile del pingüino",
       "categoria": "Divertido",
@@ -1581,6 +1619,16 @@
       "categoria": "Relajante",
       "tipo": "tono_llamada",
       "url": "assets/tonos/relajante-3-brisa.mp3",
+      "miniatura": null,
+      "tamano_bytes": 427616,
+      "duracion_seg": 26.7
+    },
+    {
+      "id": "tono-relajante-19-brisa-de-diciembre",
+      "nombre": "Brisa de diciembre",
+      "categoria": "Relajante",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/relajante-19-brisa-de-diciembre.mp3",
       "miniatura": null,
       "tamano_bytes": 427616,
       "duracion_seg": 26.7
@@ -2496,6 +2544,16 @@
       "duracion_seg": 3.0
     },
     {
+      "id": "notif-notificaciones-75-campana-de-trineo",
+      "nombre": "Campana de trineo",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-75-campana-de-trineo.mp3",
+      "miniatura": null,
+      "tamano_bytes": 52288,
+      "duracion_seg": 3.2
+    },
+    {
       "id": "notif-notificaciones-9-campana-viento",
       "nombre": "Campana de viento",
       "categoria": "Notificaciones",
@@ -2681,6 +2739,16 @@
       "categoria": "Notificaciones",
       "tipo": "notificacion",
       "url": "assets/tonos/notificaciones-74-destello-de-escarcha.mp3",
+      "miniatura": null,
+      "tamano_bytes": 55632,
+      "duracion_seg": 3.4
+    },
+    {
+      "id": "notif-notificaciones-76-destello-de-estrella-polar",
+      "nombre": "Destello de estrella polar",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-76-destello-de-estrella-polar.mp3",
       "miniatura": null,
       "tamano_bytes": 55632,
       "duracion_seg": 3.4

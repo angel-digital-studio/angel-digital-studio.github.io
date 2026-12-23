@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-23",
   "base_url": "https://angel-digital-studio.github.io/tokay/",
   "totales": {
-    "fondos": 96,
-    "movimiento": 55,
-    "tonos_llamada": 92,
-    "notificaciones": 76
+    "fondos": 98,
+    "movimiento": 56,
+    "tonos_llamada": 94,
+    "notificaciones": 78
   },
   "items": [
     {
@@ -26,6 +26,15 @@
       "url": "assets/fondos/naturaleza-13-arcoiris-canon.jpg",
       "miniatura": "assets/fondos/naturaleza-13-arcoiris-canon.jpg",
       "tamano_bytes": 535062
+    },
+    {
+      "id": "fondo-animales-20-ardilla-bosque",
+      "nombre": "Ardilla en el bosque de otoño",
+      "categoria": "Animales",
+      "tipo": "fondo",
+      "url": "assets/fondos/animales-20-ardilla-bosque.jpg",
+      "miniatura": "assets/fondos/animales-20-ardilla-bosque.jpg",
+      "tamano_bytes": 371002
     },
     {
       "id": "fondo-desierto-1-atardecer",
@@ -874,6 +883,15 @@
       "tamano_bytes": 718453
     },
     {
+      "id": "fondo-navidad-4-arbol-plaza",
+      "nombre": "Árbol de Navidad en la plaza",
+      "categoria": "Navidad",
+      "tipo": "fondo",
+      "url": "assets/fondos/navidad-4-arbol-plaza.jpg",
+      "miniatura": "assets/fondos/navidad-4-arbol-plaza.jpg",
+      "tamano_bytes": 674317
+    },
+    {
       "id": "mov-abejas-lavanda",
       "nombre": "Abejas volando entre lavanda al atardecer",
       "categoria": "Naturaleza",
@@ -1301,6 +1319,16 @@
       "url": "assets/movimiento/peces-koi.mp4",
       "miniatura": null,
       "tamano_bytes": 7831697,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-pinguinito-patinando-luces",
+      "nombre": "Pingüinito patinando entre luces",
+      "categoria": "Caricaturas",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/pinguinito-patinando-luces.mp4",
+      "miniatura": "assets/movimiento/pinguinito-patinando-luces.jpg",
+      "tamano_bytes": 993131,
       "duracion_seg": 10.0
     },
     {
@@ -1974,6 +2002,16 @@
       "duracion_seg": 20.0
     },
     {
+      "id": "tono-electronica-29-nochebuena-neon",
+      "nombre": "Nochebuena en neón",
+      "categoria": "Electrónica",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/electronica-29-nochebuena-neon.mp3",
+      "miniatura": null,
+      "tamano_bytes": 434721,
+      "duracion_seg": 27.1
+    },
+    {
       "id": "tono-naturaleza-2-oceano",
       "nombre": "Océano",
       "categoria": "Naturaleza",
@@ -2222,6 +2260,16 @@
       "miniatura": null,
       "tamano_bytes": 361160,
       "duracion_seg": 22.5
+    },
+    {
+      "id": "tono-clasico-19-vals-de-la-estrella",
+      "nombre": "Vals de la estrella",
+      "categoria": "Clásico",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/clasico-19-vals-de-la-estrella.mp3",
+      "miniatura": null,
+      "tamano_bytes": 384984,
+      "duracion_seg": 24.0
     },
     {
       "id": "tono-clasico-11-vals-de-la-luna",
@@ -2534,6 +2582,16 @@
       "duracion_seg": 3.0
     },
     {
+      "id": "notif-notificaciones-77-campana-de-nochebuena",
+      "nombre": "Campana de Nochebuena",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-77-campana-de-nochebuena.mp3",
+      "miniatura": null,
+      "tamano_bytes": 52288,
+      "duracion_seg": 3.2
+    },
+    {
       "id": "notif-notificaciones-24-campana-plata",
       "nombre": "Campana de plata",
       "categoria": "Notificaciones",
@@ -2749,6 +2807,16 @@
       "categoria": "Notificaciones",
       "tipo": "notificacion",
       "url": "assets/tonos/notificaciones-76-destello-de-estrella-polar.mp3",
+      "miniatura": null,
+      "tamano_bytes": 55632,
+      "duracion_seg": 3.4
+    },
+    {
+      "id": "notif-notificaciones-78-destello-de-guirnalda",
+      "nombre": "Destello de guirnalda",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-78-destello-de-guirnalda.mp3",
       "miniatura": null,
       "tamano_bytes": 55632,
       "duracion_seg": 3.4

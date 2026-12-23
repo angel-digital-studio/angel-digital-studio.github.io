@@ -1,1 +1,39 @@
-{"actualizado":"2026-12-22","facebook":{"alcance_7d":1637,"seguidores":299,"top_reels":[{"titulo":"Prepara tu CV de logros del año con ChatGPT","vistas":262},{"titulo":"3 prompts con Claude para convertir tus notas en acuerdos y tareas","vistas":256},{"titulo":"Crea tu sticker de WhatsApp con IA","vistas":246}],"vistas_reels":1429},"hoy":[{"estado":"Pendiente · sin confirmar en la página · sin comentario con link","hora":"10:00","titulo":"3 prompts con Claude para hacer tu tarea entendiendo, no copiando"},{"estado":"Pendiente · sin confirmar en la página · sin comentario con link","hora":"15:00","titulo":"Te enseño a crear tu organizador de posada con Claude, sin programar"},{"estado":"Pendiente · sin confirmar en la página · sin comentario con link","hora":"19:00","titulo":"3 prompts con Claude para tus compras de Navidad sin gastar de más"}]}
+{
+  "actualizado": "2026-12-23",
+  "facebook": {
+    "seguidores": 305,
+    "alcance_7d": 1138,
+    "vistas_reels": 1163,
+    "top_reels": [
+      {
+        "titulo": "3 prompts con Claude para convertir tus notas en acuerdos y tareas",
+        "vistas": 260
+      },
+      {
+        "titulo": "3 IA chinas GRATIS para hacer videos sin salir en cámara",
+        "vistas": 251
+      },
+      {
+        "titulo": "Crea tu sticker de WhatsApp con IA",
+        "vistas": 248
+      }
+    ]
+  },
+  "hoy": [
+    {
+      "hora": "10:00",
+      "titulo": "3 prompts con Claude para vender lo que ya no usas sin regalarlo",
+      "estado": "Pendiente · sin confirmar en la página · sin comentario con link"
+    },
+    {
+      "hora": "15:00",
+      "titulo": "Te enseño a crear tu rastreador de hábitos 2027 con Claude, sin programar",
+      "estado": "Pendiente · sin confirmar en la página · sin comentario con link"
+    },
+    {
+      "hora": "19:00",
+      "titulo": "3 prompts con Claude para responder reseñas de tu negocio sin sonar robot",
+      "estado": "Pendiente · sin confirmar en la página · sin comentario con link"
+    }
+  ]
+}

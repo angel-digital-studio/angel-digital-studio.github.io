@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "actualizado": "2026-12-23",
+  "actualizado": "2026-12-24",
   "base_url": "https://angel-digital-studio.github.io/tokay/",
   "totales": {
-    "fondos": 98,
-    "movimiento": 56,
-    "tonos_llamada": 94,
-    "notificaciones": 78
+    "fondos": 100,
+    "movimiento": 57,
+    "tonos_llamada": 96,
+    "notificaciones": 80
   },
   "items": [
     {
@@ -379,6 +379,15 @@
       "tamano_bytes": 550500
     },
     {
+      "id": "fondo-navidad-5-farolitos-nochebuena",
+      "nombre": "Farolitos de Nochebuena",
+      "categoria": "Navidad",
+      "tipo": "fondo",
+      "url": "assets/fondos/navidad-5-farolitos-nochebuena.jpg",
+      "miniatura": "assets/fondos/navidad-5-farolitos-nochebuena.jpg",
+      "tamano_bytes": 863434
+    },
+    {
       "id": "fondo-animales-17-flamenco-laguna",
       "nombre": "Flamenco rosado en la laguna",
       "categoria": "Animales",
@@ -739,6 +748,15 @@
       "tamano_bytes": 684811
     },
     {
+      "id": "fondo-animales-21-reno-estrellas",
+      "nombre": "Reno bajo las estrellas",
+      "categoria": "Animales",
+      "tipo": "fondo",
+      "url": "assets/fondos/animales-21-reno-estrellas.jpg",
+      "miniatura": "assets/fondos/animales-21-reno-estrellas.jpg",
+      "tamano_bytes": 632729
+    },
+    {
       "id": "fondo-neon-3-retrato",
       "nombre": "Retrato con luces neón",
       "categoria": "Neón",
@@ -1079,6 +1097,16 @@
       "url": "assets/movimiento/gatito-astronauta.mp4",
       "miniatura": "assets/movimiento/gatito-astronauta.jpg",
       "tamano_bytes": 3195163,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-gatito-navidad-arbol",
+      "nombre": "Gatito junto al árbol de Navidad",
+      "categoria": "Caricaturas",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/gatito-navidad-arbol.mp4",
+      "miniatura": "assets/movimiento/gatito-navidad-arbol.jpg",
+      "tamano_bytes": 1873166,
       "duracion_seg": 10.0
     },
     {
@@ -1582,6 +1610,16 @@
       "duracion_seg": 25.5
     },
     {
+      "id": "tono-divertido-16-baile-del-gatito-navideno",
+      "nombre": "Baile del gatito navideño",
+      "categoria": "Divertido",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/divertido-16-baile-del-gatito-navideno.mp3",
+      "miniatura": null,
+      "tamano_bytes": 408390,
+      "duracion_seg": 25.5
+    },
+    {
       "id": "tono-divertido-12-baile-del-pinguino",
       "nombre": "Baile del pingüino",
       "categoria": "Divertido",
@@ -1990,6 +2028,16 @@
       "miniatura": null,
       "tamano_bytes": 336501,
       "duracion_seg": 21.0
+    },
+    {
+      "id": "tono-relajante-20-noche-de-farolitos",
+      "nombre": "Noche de farolitos",
+      "categoria": "Relajante",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/relajante-20-noche-de-farolitos.mp3",
+      "miniatura": null,
+      "tamano_bytes": 534613,
+      "duracion_seg": 33.3
     },
     {
       "id": "tono-relajante-10-noche-serena",
@@ -2902,6 +2950,16 @@
       "duracion_seg": 4.5
     },
     {
+      "id": "notif-notificaciones-80-estrella-de-navidad",
+      "nombre": "Estrella de Navidad",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-80-estrella-de-navidad.mp3",
+      "miniatura": null,
+      "tamano_bytes": 58558,
+      "duracion_seg": 3.6
+    },
+    {
       "id": "notif-notificaciones-16-estrellita",
       "nombre": "Estrellita",
       "categoria": "Notificaciones",
@@ -2910,6 +2968,16 @@
       "miniatura": null,
       "tamano_bytes": 48945,
       "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-79-farolito-brillante",
+      "nombre": "Farolito brillante",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-79-farolito-brillante.mp3",
+      "miniatura": null,
+      "tamano_bytes": 52288,
+      "duracion_seg": 3.2
     },
     {
       "id": "notif-notificaciones-5-gota",

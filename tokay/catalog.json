@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "actualizado": "2026-12-24",
+  "actualizado": "2026-12-25",
   "base_url": "https://angel-digital-studio.github.io/tokay/",
   "totales": {
-    "fondos": 100,
-    "movimiento": 57,
-    "tonos_llamada": 96,
-    "notificaciones": 80
+    "fondos": 102,
+    "movimiento": 58,
+    "tonos_llamada": 98,
+    "notificaciones": 82
   },
   "items": [
     {
@@ -134,6 +134,15 @@
       "url": "assets/fondos/animales-12-caballo-pradera.jpg",
       "miniatura": "assets/fondos/animales-12-caballo-pradera.jpg",
       "tamano_bytes": 406293
+    },
+    {
+      "id": "fondo-fantasia-6-cabana-cristal-navidad",
+      "nombre": "Cabaña de cristal en Navidad",
+      "categoria": "Fantasía",
+      "tipo": "fondo",
+      "url": "assets/fondos/fantasia-6-cabana-cristal-navidad.jpg",
+      "miniatura": "assets/fondos/fantasia-6-cabana-cristal-navidad.jpg",
+      "tamano_bytes": 585241
     },
     {
       "id": "fondo-cafe-1-lluvia-ventana",
@@ -368,6 +377,15 @@
       "url": "assets/fondos/deportes-1-estadio.jpg",
       "miniatura": "assets/fondos/deportes-1-estadio.jpg",
       "tamano_bytes": 577499
+    },
+    {
+      "id": "fondo-oceano-8-faro-guirnaldas",
+      "nombre": "Faro con guirnaldas de Navidad",
+      "categoria": "Océano",
+      "tipo": "fondo",
+      "url": "assets/fondos/oceano-8-faro-guirnaldas.jpg",
+      "miniatura": "assets/fondos/oceano-8-faro-guirnaldas.jpg",
+      "tamano_bytes": 412215
     },
     {
       "id": "fondo-oceano-2-faro-atardecer",
@@ -1350,6 +1368,16 @@
       "duracion_seg": 10.0
     },
     {
+      "id": "mov-perrito-regalos-trineo",
+      "nombre": "Perrito repartiendo regalos",
+      "categoria": "Caricaturas",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/perrito-regalos-trineo.mp4",
+      "miniatura": "assets/movimiento/perrito-regalos-trineo.jpg",
+      "tamano_bytes": 1154575,
+      "duracion_seg": 10.0
+    },
+    {
       "id": "mov-pinguinito-patinando-luces",
       "nombre": "Pingüinito patinando entre luces",
       "categoria": "Caricaturas",
@@ -1498,6 +1526,16 @@
       "miniatura": null,
       "tamano_bytes": 439737,
       "duracion_seg": 27.4
+    },
+    {
+      "id": "tono-clasico-20-amanecer-de-navidad",
+      "nombre": "Amanecer de Navidad",
+      "categoria": "Clásico",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/clasico-20-amanecer-de-navidad.mp3",
+      "miniatura": null,
+      "tamano_bytes": 481115,
+      "duracion_seg": 30.0
     },
     {
       "id": "tono-electronica-27-amanecer-de-neon",
@@ -2190,6 +2228,16 @@
       "duracion_seg": 19.1
     },
     {
+      "id": "tono-divertido-17-saltos-del-perrito-repartidor",
+      "nombre": "Saltos del perrito repartidor",
+      "categoria": "Divertido",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/divertido-17-saltos-del-perrito-repartidor.mp3",
+      "miniatura": null,
+      "tamano_bytes": 384984,
+      "duracion_seg": 24.0
+    },
+    {
       "id": "tono-naturaleza-7-selva-amanecer",
       "nombre": "Selva al amanecer",
       "categoria": "Naturaleza",
@@ -2590,6 +2638,16 @@
       "duracion_seg": 2.5
     },
     {
+      "id": "notif-notificaciones-81-campana-de-amanecer",
+      "nombre": "Campana de amanecer",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-81-campana-de-amanecer.mp3",
+      "miniatura": null,
+      "tamano_bytes": 52288,
+      "duracion_seg": 3.2
+    },
+    {
       "id": "notif-notificaciones-67-campana-de-coral",
       "nombre": "Campana de coral",
       "categoria": "Notificaciones",
@@ -2888,6 +2946,16 @@
       "miniatura": null,
       "tamano_bytes": 58558,
       "duracion_seg": 3.6
+    },
+    {
+      "id": "notif-notificaciones-82-destello-de-regalo",
+      "nombre": "Destello de regalo",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-82-destello-de-regalo.mp3",
+      "miniatura": null,
+      "tamano_bytes": 55632,
+      "duracion_seg": 3.4
     },
     {
       "id": "notif-notificaciones-1-ding",

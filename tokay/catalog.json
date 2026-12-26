@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "actualizado": "2026-12-25",
+  "actualizado": "2026-12-26",
   "base_url": "https://angel-digital-studio.github.io/tokay/",
   "totales": {
-    "fondos": 102,
-    "movimiento": 58,
-    "tonos_llamada": 98,
-    "notificaciones": 82
+    "fondos": 104,
+    "movimiento": 59,
+    "tonos_llamada": 100,
+    "notificaciones": 84
   },
   "items": [
     {
@@ -242,6 +242,15 @@
       "url": "assets/fondos/fantasia-1-castillo.jpg",
       "miniatura": "assets/fondos/fantasia-1-castillo.jpg",
       "tamano_bytes": 489304
+    },
+    {
+      "id": "fondo-mexico-4-cenote-turquesa",
+      "nombre": "Cenote turquesa en la selva",
+      "categoria": "México",
+      "tipo": "fondo",
+      "url": "assets/fondos/mexico-4-cenote-turquesa.jpg",
+      "miniatura": "assets/fondos/mexico-4-cenote-turquesa.jpg",
+      "tamano_bytes": 718016
     },
     {
       "id": "fondo-naturaleza-9-cerezos-atardecer",
@@ -557,6 +566,15 @@
       "url": "assets/fondos/minimalista-1.jpg",
       "miniatura": "assets/fondos/minimalista-1.jpg",
       "tamano_bytes": 204563
+    },
+    {
+      "id": "fondo-animales-22-mapache-rio",
+      "nombre": "Mapache junto al río",
+      "categoria": "Animales",
+      "tipo": "fondo",
+      "url": "assets/fondos/animales-22-mapache-rio.jpg",
+      "miniatura": "assets/fondos/animales-22-mapache-rio.jpg",
+      "tamano_bytes": 480345
     },
     {
       "id": "fondo-navidad-3-mercado-luces",
@@ -1258,6 +1276,16 @@
       "duracion_seg": 10.0
     },
     {
+      "id": "mov-mapachito-carrito-mercado",
+      "nombre": "Mapachito en carrito del mercado",
+      "categoria": "Caricaturas",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/mapachito-carrito-mercado.mp4",
+      "miniatura": "assets/movimiento/mapachito-carrito-mercado.jpg",
+      "tamano_bytes": 2086176,
+      "duracion_seg": 10.0
+    },
+    {
       "id": "mov-mariposas-jardin",
       "nombre": "Mariposas en el jardín",
       "categoria": "Naturaleza",
@@ -1838,6 +1866,16 @@
       "duracion_seg": 25.0
     },
     {
+      "id": "tono-naturaleza-9-cenote-sereno",
+      "nombre": "Cenote sereno",
+      "categoria": "Naturaleza",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/naturaleza-9-cenote-sereno.mp3",
+      "miniatura": null,
+      "tamano_bytes": 481115,
+      "duracion_seg": 30.0
+    },
+    {
       "id": "tono-electronica-2-circuito",
       "nombre": "Circuito",
       "categoria": "Electrónica",
@@ -1986,6 +2024,16 @@
       "miniatura": null,
       "tamano_bytes": 341934,
       "duracion_seg": 21.3
+    },
+    {
+      "id": "tono-electronica-30-latido-turquesa",
+      "nombre": "Latido turquesa",
+      "categoria": "Electrónica",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/electronica-30-latido-turquesa.mp3",
+      "miniatura": null,
+      "tamano_bytes": 481115,
+      "duracion_seg": 30.0
     },
     {
       "id": "tono-naturaleza-4-lluvia-bosque",
@@ -3058,6 +3106,16 @@
       "duracion_seg": 2.5
     },
     {
+      "id": "notif-notificaciones-83-gota-de-cenote",
+      "nombre": "Gota de cenote",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-83-gota-de-cenote.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
       "id": "notif-notificaciones-63-gota-de-cristal",
       "nombre": "Gota de cristal",
       "categoria": "Notificaciones",
@@ -3276,6 +3334,16 @@
       "miniatura": null,
       "tamano_bytes": 52288,
       "duracion_seg": 3.2
+    },
+    {
+      "id": "notif-notificaciones-84-tintineo-del-mercado",
+      "nombre": "Tintineo del mercado",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-84-tintineo-del-mercado.mp3",
+      "miniatura": null,
+      "tamano_bytes": 55632,
+      "duracion_seg": 3.4
     },
     {
       "id": "notif-notificaciones-29-trineo-magico",

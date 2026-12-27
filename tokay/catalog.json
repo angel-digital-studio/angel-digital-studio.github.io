@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "actualizado": "2026-12-26",
+  "actualizado": "2026-12-27",
   "base_url": "https://angel-digital-studio.github.io/tokay/",
   "totales": {
-    "fondos": 104,
-    "movimiento": 59,
-    "tonos_llamada": 100,
-    "notificaciones": 84
+    "fondos": 106,
+    "movimiento": 60,
+    "tonos_llamada": 102,
+    "notificaciones": 86
   },
   "items": [
     {
@@ -314,6 +314,15 @@
       "url": "assets/fondos/animales-3-colibri.jpg",
       "miniatura": "assets/fondos/animales-3-colibri.jpg",
       "tamano_bytes": 492470
+    },
+    {
+      "id": "fondo-espacio-11-cometa-observatorio",
+      "nombre": "Cometa sobre el observatorio",
+      "categoria": "Espacio",
+      "tipo": "fondo",
+      "url": "assets/fondos/espacio-11-cometa-observatorio.jpg",
+      "miniatura": "assets/fondos/espacio-11-cometa-observatorio.jpg",
+      "tamano_bytes": 477144
     },
     {
       "id": "fondo-fantasia-3-cueva-cristal",
@@ -647,6 +656,15 @@
       "url": "assets/fondos/navidad-1-nochebuena.jpg",
       "miniatura": "assets/fondos/navidad-1-nochebuena.jpg",
       "tamano_bytes": 728053
+    },
+    {
+      "id": "fondo-animales-23-nutria-rio",
+      "nombre": "Nutria en el río al amanecer",
+      "categoria": "Animales",
+      "tipo": "fondo",
+      "url": "assets/fondos/animales-23-nutria-rio.jpg",
+      "miniatura": "assets/fondos/animales-23-nutria-rio.jpg",
+      "tamano_bytes": 423213
     },
     {
       "id": "fondo-oceano-1-olas",
@@ -1353,6 +1371,16 @@
       "url": "assets/movimiento/nieve-pinos.mp4",
       "miniatura": null,
       "tamano_bytes": 9265476,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-nutriita-burbujas-rio",
+      "nombre": "Nutriita entre burbujas del río",
+      "categoria": "Caricaturas",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/nutriita-burbujas-rio.mp4",
+      "miniatura": "assets/movimiento/nutriita-burbujas-rio.jpg",
+      "tamano_bytes": 1258288,
       "duracion_seg": 10.0
     },
     {
@@ -2276,6 +2304,16 @@
       "duracion_seg": 19.1
     },
     {
+      "id": "tono-divertido-18-saltos-de-la-nutria",
+      "nombre": "Saltos de la nutria",
+      "categoria": "Divertido",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/divertido-18-saltos-de-la-nutria.mp3",
+      "miniatura": null,
+      "tamano_bytes": 481115,
+      "duracion_seg": 30.0
+    },
+    {
       "id": "tono-divertido-17-saltos-del-perrito-repartidor",
       "nombre": "Saltos del perrito repartidor",
       "categoria": "Divertido",
@@ -2496,6 +2534,16 @@
       "duracion_seg": 25.7
     },
     {
+      "id": "tono-clasico-21-vals-del-cometa",
+      "nombre": "Vals del cometa",
+      "categoria": "Clásico",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/clasico-21-vals-del-cometa.mp3",
+      "miniatura": null,
+      "tamano_bytes": 481115,
+      "duracion_seg": 30.0
+    },
+    {
       "id": "tono-clasico-18-vals-del-solsticio",
       "nombre": "Vals del solsticio",
       "categoria": "Clásico",
@@ -2684,6 +2732,16 @@
       "miniatura": null,
       "tamano_bytes": 41004,
       "duracion_seg": 2.5
+    },
+    {
+      "id": "notif-notificaciones-85-burbuja-de-rio",
+      "nombre": "Burbuja de río",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-85-burbuja-de-rio.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
     },
     {
       "id": "notif-notificaciones-81-campana-de-amanecer",
@@ -2934,6 +2992,16 @@
       "miniatura": null,
       "tamano_bytes": 63573,
       "duracion_seg": 3.9
+    },
+    {
+      "id": "notif-notificaciones-86-destello-de-cometa",
+      "nombre": "Destello de cometa",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-86-destello-de-cometa.mp3",
+      "miniatura": null,
+      "tamano_bytes": 55632,
+      "duracion_seg": 3.4
     },
     {
       "id": "notif-notificaciones-55-destello-de-cristal",

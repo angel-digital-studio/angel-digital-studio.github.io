@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "actualizado": "2026-12-27",
+  "actualizado": "2026-12-28",
   "base_url": "https://angel-digital-studio.github.io/tokay/",
   "totales": {
-    "fondos": 106,
-    "movimiento": 60,
-    "tonos_llamada": 102,
-    "notificaciones": 86
+    "fondos": 108,
+    "movimiento": 61,
+    "tonos_llamada": 104,
+    "notificaciones": 88
   },
   "items": [
     {
@@ -197,6 +197,15 @@
       "url": "assets/fondos/naturaleza-12-otono-rojo.jpg",
       "miniatura": "assets/fondos/naturaleza-12-otono-rojo.jpg",
       "tamano_bytes": 1141896
+    },
+    {
+      "id": "fondo-mexico-5-agave-atardecer",
+      "nombre": "Campo de agave al atardecer",
+      "categoria": "México",
+      "tipo": "fondo",
+      "url": "assets/fondos/mexico-5-agave-atardecer.jpg",
+      "miniatura": "assets/fondos/mexico-5-agave-atardecer.jpg",
+      "tamano_bytes": 695571
     },
     {
       "id": "fondo-naturaleza-6-girasoles",
@@ -530,6 +539,15 @@
       "url": "assets/fondos/naturaleza-8-lago-amanecer.jpg",
       "miniatura": "assets/fondos/naturaleza-8-lago-amanecer.jpg",
       "tamano_bytes": 399831
+    },
+    {
+      "id": "fondo-animales-24-lince-bosque-nevado",
+      "nombre": "Lince en el bosque nevado",
+      "categoria": "Animales",
+      "tipo": "fondo",
+      "url": "assets/fondos/animales-24-lince-bosque-nevado.jpg",
+      "miniatura": "assets/fondos/animales-24-lince-bosque-nevado.jpg",
+      "tamano_bytes": 657109
     },
     {
       "id": "fondo-animales-1-lobo",
@@ -1244,6 +1262,16 @@
       "duracion_seg": 10.0
     },
     {
+      "id": "mov-lincito-nieve",
+      "nombre": "Lincito jugando en la nieve",
+      "categoria": "Caricaturas",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/lincito-nieve.mp4",
+      "miniatura": "assets/movimiento/lincito-nieve.jpg",
+      "tamano_bytes": 1473505,
+      "duracion_seg": 10.0
+    },
+    {
       "id": "mov-lluvia-ventana-atardecer",
       "nombre": "Lluvia en la ventana al atardecer",
       "categoria": "Naturaleza",
@@ -1824,6 +1852,16 @@
       "duracion_seg": 22.1
     },
     {
+      "id": "tono-relajante-21-brisa-del-agave",
+      "nombre": "Brisa del agave",
+      "categoria": "Relajante",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/relajante-21-brisa-del-agave.mp3",
+      "miniatura": null,
+      "tamano_bytes": 481115,
+      "duracion_seg": 30.0
+    },
+    {
       "id": "tono-relajante-14-brisa-del-bosque",
       "nombre": "Brisa del bosque",
       "categoria": "Relajante",
@@ -2309,6 +2347,16 @@
       "categoria": "Divertido",
       "tipo": "tono_llamada",
       "url": "assets/tonos/divertido-18-saltos-de-la-nutria.mp3",
+      "miniatura": null,
+      "tamano_bytes": 481115,
+      "duracion_seg": 30.0
+    },
+    {
+      "id": "tono-divertido-19-saltos-del-lincito",
+      "nombre": "Saltos del lincito",
+      "categoria": "Divertido",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/divertido-19-saltos-del-lincito.mp3",
       "miniatura": null,
       "tamano_bytes": 481115,
       "duracion_seg": 30.0
@@ -2984,6 +3032,16 @@
       "duracion_seg": 2.5
     },
     {
+      "id": "notif-notificaciones-88-destello-de-agave",
+      "nombre": "Destello de agave",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-88-destello-de-agave.mp3",
+      "miniatura": null,
+      "tamano_bytes": 55632,
+      "duracion_seg": 3.4
+    },
+    {
       "id": "notif-notificaciones-68-destello-de-aurora",
       "nombre": "Destello de aurora",
       "categoria": "Notificaciones",
@@ -3209,6 +3267,16 @@
       "categoria": "Notificaciones",
       "tipo": "notificacion",
       "url": "assets/tonos/notificaciones-22-gota-rocio.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-87-huella-en-la-nieve",
+      "nombre": "Huella en la nieve",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-87-huella-en-la-nieve.mp3",
       "miniatura": null,
       "tamano_bytes": 48945,
       "duracion_seg": 3.0

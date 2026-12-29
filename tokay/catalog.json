@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "actualizado": "2026-12-28",
+  "actualizado": "2026-12-29",
   "base_url": "https://angel-digital-studio.github.io/tokay/",
   "totales": {
-    "fondos": 108,
-    "movimiento": 61,
-    "tonos_llamada": 104,
-    "notificaciones": 88
+    "fondos": 110,
+    "movimiento": 62,
+    "tonos_llamada": 106,
+    "notificaciones": 90
   },
   "items": [
     {
@@ -125,6 +125,15 @@
       "url": "assets/fondos/animales-4-buho-nieve.jpg",
       "miniatura": "assets/fondos/animales-4-buho-nieve.jpg",
       "tamano_bytes": 454548
+    },
+    {
+      "id": "fondo-oceano-9-caballito-de-mar",
+      "nombre": "Caballito de mar entre corales",
+      "categoria": "Océano",
+      "tipo": "fondo",
+      "url": "assets/fondos/oceano-9-caballito-de-mar.jpg",
+      "miniatura": "assets/fondos/oceano-9-caballito-de-mar.jpg",
+      "tamano_bytes": 626900
     },
     {
       "id": "fondo-animales-12-caballo-pradera",
@@ -910,6 +919,15 @@
       "tamano_bytes": 768769
     },
     {
+      "id": "fondo-mexico-6-trajinera-xochimilco",
+      "nombre": "Trajinera de colores en Xochimilco",
+      "categoria": "México",
+      "tipo": "fondo",
+      "url": "assets/fondos/mexico-6-trajinera-xochimilco.jpg",
+      "miniatura": "assets/fondos/mexico-6-trajinera-xochimilco.jpg",
+      "tamano_bytes": 780174
+    },
+    {
       "id": "fondo-invierno-2-tren-nocturno",
       "nombre": "Tren nocturno en la nieve",
       "categoria": "Invierno",
@@ -1059,6 +1077,16 @@
       "url": "assets/movimiento/buho-bosque-nevado.mp4",
       "miniatura": "assets/movimiento/buho-bosque-nevado.jpg",
       "tamano_bytes": 8408184,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-caballito-mar-burbujas",
+      "nombre": "Caballito de mar entre burbujas",
+      "categoria": "Caricaturas",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/caballito-mar-burbujas.mp4",
+      "miniatura": "assets/movimiento/caballito-mar-burbujas.jpg",
+      "tamano_bytes": 1161498,
       "duracion_seg": 10.0
     },
     {
@@ -1642,6 +1670,16 @@
       "duracion_seg": 19.2
     },
     {
+      "id": "tono-naturaleza-10-amanecer-en-xochimilco",
+      "nombre": "Amanecer en Xochimilco",
+      "categoria": "Naturaleza",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/naturaleza-10-amanecer-en-xochimilco.mp3",
+      "miniatura": null,
+      "tamano_bytes": 481115,
+      "duracion_seg": 30.0
+    },
+    {
       "id": "tono-electronica-23-arco-de-neon",
       "nombre": "Arco de neón",
       "categoria": "Electrónica",
@@ -2080,6 +2118,16 @@
       "miniatura": null,
       "tamano_bytes": 384984,
       "duracion_seg": 24.0
+    },
+    {
+      "id": "tono-electronica-31-latido-de-coral",
+      "nombre": "Latido de coral",
+      "categoria": "Electrónica",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/electronica-31-latido-de-coral.mp3",
+      "miniatura": null,
+      "tamano_bytes": 481115,
+      "duracion_seg": 30.0
     },
     {
       "id": "tono-electronica-25-latido-de-neon",
@@ -2782,6 +2830,16 @@
       "duracion_seg": 2.5
     },
     {
+      "id": "notif-notificaciones-89-burbuja-de-coral",
+      "nombre": "Burbuja de coral",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-89-burbuja-de-coral.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
       "id": "notif-notificaciones-85-burbuja-de-rio",
       "nombre": "Burbuja de río",
       "categoria": "Notificaciones",
@@ -3220,6 +3278,16 @@
       "miniatura": null,
       "tamano_bytes": 52288,
       "duracion_seg": 3.2
+    },
+    {
+      "id": "notif-notificaciones-90-flor-de-trajinera",
+      "nombre": "Flor de trajinera",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-90-flor-de-trajinera.mp3",
+      "miniatura": null,
+      "tamano_bytes": 55632,
+      "duracion_seg": 3.4
     },
     {
       "id": "notif-notificaciones-5-gota",

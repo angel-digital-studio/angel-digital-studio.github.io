@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "actualizado": "2026-12-29",
+  "actualizado": "2026-12-30",
   "base_url": "https://angel-digital-studio.github.io/tokay/",
   "totales": {
-    "fondos": 110,
-    "movimiento": 62,
-    "tonos_llamada": 106,
-    "notificaciones": 90
+    "fondos": 112,
+    "movimiento": 63,
+    "tonos_llamada": 108,
+    "notificaciones": 92
   },
   "items": [
     {
@@ -406,6 +406,15 @@
       "tamano_bytes": 507526
     },
     {
+      "id": "fondo-animales-25-erizo-manzanas",
+      "nombre": "Erizo entre manzanas",
+      "categoria": "Animales",
+      "tipo": "fondo",
+      "url": "assets/fondos/animales-25-erizo-manzanas.jpg",
+      "miniatura": "assets/fondos/animales-25-erizo-manzanas.jpg",
+      "tamano_bytes": 545891
+    },
+    {
       "id": "fondo-deportes-1-estadio",
       "nombre": "Estadio de fútbol de noche",
       "categoria": "Deportes",
@@ -449,6 +458,15 @@
       "url": "assets/fondos/animales-17-flamenco-laguna.jpg",
       "miniatura": "assets/fondos/animales-17-flamenco-laguna.jpg",
       "tamano_bytes": 484908
+    },
+    {
+      "id": "fondo-ciudad-nocturna-3-fuegos-artificiales",
+      "nombre": "Fuegos artificiales sobre la ciudad",
+      "categoria": "Ciudad nocturna",
+      "tipo": "fondo",
+      "url": "assets/fondos/ciudad-nocturna-3-fuegos-artificiales.jpg",
+      "miniatura": "assets/fondos/ciudad-nocturna-3-fuegos-artificiales.jpg",
+      "tamano_bytes": 912995
     },
     {
       "id": "fondo-espacio-9-galaxia-espiral",
@@ -1207,6 +1225,16 @@
       "url": "assets/movimiento/gatito-navidad-arbol.mp4",
       "miniatura": "assets/movimiento/gatito-navidad-arbol.jpg",
       "tamano_bytes": 1873166,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-gatito-fuegos-artificiales",
+      "nombre": "Gatito mirando fuegos artificiales",
+      "categoria": "Caricaturas",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/gatito-fuegos-artificiales.mp4",
+      "miniatura": "assets/movimiento/gatito-fuegos-artificiales.jpg",
+      "tamano_bytes": 1367732,
       "duracion_seg": 10.0
     },
     {
@@ -2090,6 +2118,16 @@
       "duracion_seg": 18.2
     },
     {
+      "id": "tono-electronica-32-fiesta-de-medianoche",
+      "nombre": "Fiesta de medianoche",
+      "categoria": "Electrónica",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/electronica-32-fiesta-de-medianoche.mp3",
+      "miniatura": null,
+      "tamano_bytes": 481115,
+      "duracion_seg": 30.0
+    },
+    {
       "id": "tono-electronica-20-horizonte-electrico",
       "nombre": "Horizonte eléctrico",
       "categoria": "Electrónica",
@@ -2395,6 +2433,16 @@
       "categoria": "Divertido",
       "tipo": "tono_llamada",
       "url": "assets/tonos/divertido-18-saltos-de-la-nutria.mp3",
+      "miniatura": null,
+      "tamano_bytes": 481115,
+      "duracion_seg": 30.0
+    },
+    {
+      "id": "tono-divertido-20-saltos-del-ericito",
+      "nombre": "Saltos del ericito",
+      "categoria": "Divertido",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/divertido-20-saltos-del-ericito.mp3",
       "miniatura": null,
       "tamano_bytes": 481115,
       "duracion_seg": 30.0
@@ -2860,6 +2908,16 @@
       "duracion_seg": 3.2
     },
     {
+      "id": "notif-notificaciones-92-campana-de-ano-nuevo",
+      "nombre": "Campana de Año Nuevo",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-92-campana-de-ano-nuevo.mp3",
+      "miniatura": null,
+      "tamano_bytes": 58558,
+      "duracion_seg": 3.6
+    },
+    {
       "id": "notif-notificaciones-67-campana-de-coral",
       "nombre": "Campana de coral",
       "categoria": "Notificaciones",
@@ -3148,6 +3206,16 @@
       "miniatura": null,
       "tamano_bytes": 55632,
       "duracion_seg": 3.4
+    },
+    {
+      "id": "notif-notificaciones-91-destello-de-fuegos",
+      "nombre": "Destello de fuegos",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-91-destello-de-fuegos.mp3",
+      "miniatura": null,
+      "tamano_bytes": 52288,
+      "duracion_seg": 3.2
     },
     {
       "id": "notif-notificaciones-78-destello-de-guirnalda",

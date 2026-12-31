@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "actualizado": "2026-12-30",
+  "actualizado": "2026-12-31",
   "base_url": "https://angel-digital-studio.github.io/tokay/",
   "totales": {
-    "fondos": 112,
-    "movimiento": 63,
-    "tonos_llamada": 108,
-    "notificaciones": 92
+    "fondos": 114,
+    "movimiento": 64,
+    "tonos_llamada": 110,
+    "notificaciones": 94
   },
   "items": [
     {
@@ -242,6 +242,15 @@
       "url": "assets/fondos/naturaleza-11-tulipanes-amanecer.jpg",
       "miniatura": "assets/fondos/naturaleza-11-tulipanes-amanecer.jpg",
       "tamano_bytes": 378976
+    },
+    {
+      "id": "fondo-animales-26-capibara-rio",
+      "nombre": "Capibara tranquila en el río",
+      "categoria": "Animales",
+      "tipo": "fondo",
+      "url": "assets/fondos/animales-26-capibara-rio.jpg",
+      "miniatura": "assets/fondos/animales-26-capibara-rio.jpg",
+      "tamano_bytes": 798164
     },
     {
       "id": "fondo-naturaleza-3-cascada",
@@ -982,6 +991,15 @@
       "tamano_bytes": 680201
     },
     {
+      "id": "fondo-mexico-7-volcan-amanecer-ano-nuevo",
+      "nombre": "Volcán al amanecer de Año Nuevo",
+      "categoria": "México",
+      "tipo": "fondo",
+      "url": "assets/fondos/mexico-7-volcan-amanecer-ano-nuevo.jpg",
+      "miniatura": "assets/fondos/mexico-7-volcan-amanecer-ano-nuevo.jpg",
+      "tamano_bytes": 638464
+    },
+    {
       "id": "fondo-volcan-atardecer",
       "nombre": "Volcán al atardecer",
       "categoria": "Naturaleza",
@@ -1105,6 +1123,16 @@
       "url": "assets/movimiento/caballito-mar-burbujas.mp4",
       "miniatura": "assets/movimiento/caballito-mar-burbujas.jpg",
       "tamano_bytes": 1161498,
+      "duracion_seg": 10.0
+    },
+    {
+      "id": "mov-capibara-mariposas-rio",
+      "nombre": "Capibarita con mariposas en el río",
+      "categoria": "Caricaturas",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/capibara-mariposas-rio.mp4",
+      "miniatura": "assets/movimiento/capibara-mariposas-rio.jpg",
+      "tamano_bytes": 1632666,
       "duracion_seg": 10.0
     },
     {
@@ -1868,6 +1896,16 @@
       "duracion_seg": 24.0
     },
     {
+      "id": "tono-electronica-33-brindis-de-medianoche",
+      "nombre": "Brindis de medianoche",
+      "categoria": "Electrónica",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/electronica-33-brindis-de-medianoche.mp3",
+      "miniatura": null,
+      "tamano_bytes": 481115,
+      "duracion_seg": 30.0
+    },
+    {
       "id": "tono-relajante-3-brisa",
       "nombre": "Brisa",
       "categoria": "Relajante",
@@ -2306,6 +2344,16 @@
       "miniatura": null,
       "tamano_bytes": 454365,
       "duracion_seg": 28.3
+    },
+    {
+      "id": "tono-divertido-21-pasos-del-capibara",
+      "nombre": "Pasos del capibara",
+      "categoria": "Divertido",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/divertido-21-pasos-del-capibara.mp3",
+      "miniatura": null,
+      "tamano_bytes": 481115,
+      "duracion_seg": 30.0
     },
     {
       "id": "tono-divertido-3-payasito",
@@ -2786,6 +2834,16 @@
       "miniatura": null,
       "tamano_bytes": 48945,
       "duracion_seg": 3.0
+    },
+    {
+      "id": "notif-notificaciones-93-brillo-de-brindis",
+      "nombre": "Brillo de brindis",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-93-brillo-de-brindis.mp3",
+      "miniatura": null,
+      "tamano_bytes": 52288,
+      "duracion_seg": 3.2
     },
     {
       "id": "notif-notificaciones-28-brillo-de-estrella",
@@ -3316,6 +3374,16 @@
       "miniatura": null,
       "tamano_bytes": 73186,
       "duracion_seg": 4.5
+    },
+    {
+      "id": "notif-notificaciones-94-eco-de-uvas",
+      "nombre": "Eco de uvas",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-94-eco-de-uvas.mp3",
+      "miniatura": null,
+      "tamano_bytes": 58558,
+      "duracion_seg": 3.6
     },
     {
       "id": "notif-notificaciones-80-estrella-de-navidad",

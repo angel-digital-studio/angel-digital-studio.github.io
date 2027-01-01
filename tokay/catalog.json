@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "actualizado": "2026-12-31",
+  "actualizado": "2027-01-01",
   "base_url": "https://angel-digital-studio.github.io/tokay/",
   "totales": {
-    "fondos": 114,
-    "movimiento": 64,
-    "tonos_llamada": 110,
-    "notificaciones": 94
+    "fondos": 116,
+    "movimiento": 65,
+    "tonos_llamada": 112,
+    "notificaciones": 96
   },
   "items": [
     {
@@ -197,6 +197,15 @@
       "url": "assets/fondos/ciudad-nocturna-1-callejon-neon.jpg",
       "miniatura": "assets/fondos/ciudad-nocturna-1-callejon-neon.jpg",
       "tamano_bytes": 748445
+    },
+    {
+      "id": "fondo-animales-27-camaleon-arcoiris",
+      "nombre": "Camaleón arcoíris en la rama",
+      "categoria": "Animales",
+      "tipo": "fondo",
+      "url": "assets/fondos/animales-27-camaleon-arcoiris.jpg",
+      "miniatura": "assets/fondos/animales-27-camaleon-arcoiris.jpg",
+      "tamano_bytes": 422329
     },
     {
       "id": "fondo-naturaleza-12-otono-rojo",
@@ -449,6 +458,15 @@
       "url": "assets/fondos/oceano-2-faro-atardecer.jpg",
       "miniatura": "assets/fondos/oceano-2-faro-atardecer.jpg",
       "tamano_bytes": 550500
+    },
+    {
+      "id": "fondo-fantasia-7-faro-nubes",
+      "nombre": "Faro flotante entre nubes",
+      "categoria": "Fantasía",
+      "tipo": "fondo",
+      "url": "assets/fondos/fantasia-7-faro-nubes.jpg",
+      "miniatura": "assets/fondos/fantasia-7-faro-nubes.jpg",
+      "tamano_bytes": 275672
     },
     {
       "id": "fondo-navidad-5-farolitos-nochebuena",
@@ -1236,6 +1254,16 @@
       "duracion_seg": 10.0
     },
     {
+      "id": "mov-gatito-astronauta-flotando",
+      "nombre": "Gatito astronauta flotando",
+      "categoria": "Caricaturas",
+      "tipo": "movimiento",
+      "url": "assets/movimiento/gatito-astronauta-flotando.mp4",
+      "miniatura": "assets/movimiento/gatito-astronauta-flotando.jpg",
+      "tamano_bytes": 1706026,
+      "duracion_seg": 10.0
+    },
+    {
       "id": "mov-gatito-astronauta",
       "nombre": "Gatito astronauta flotando entre estrellas",
       "categoria": "Caricaturas",
@@ -1924,6 +1952,16 @@
       "miniatura": null,
       "tamano_bytes": 427616,
       "duracion_seg": 26.7
+    },
+    {
+      "id": "tono-relajante-22-brisa-de-enero",
+      "nombre": "Brisa de enero",
+      "categoria": "Relajante",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/relajante-22-brisa-de-enero.mp3",
+      "miniatura": null,
+      "tamano_bytes": 481115,
+      "duracion_seg": 30.0
     },
     {
       "id": "tono-relajante-11-brisa-de-estrellas",
@@ -2726,6 +2764,16 @@
       "duracion_seg": 25.7
     },
     {
+      "id": "tono-clasico-22-vals-del-ano-nuevo",
+      "nombre": "Vals del Año Nuevo",
+      "categoria": "Clásico",
+      "tipo": "tono_llamada",
+      "url": "assets/tonos/clasico-22-vals-del-ano-nuevo.mp3",
+      "miniatura": null,
+      "tamano_bytes": 481115,
+      "duracion_seg": 30.0
+    },
+    {
       "id": "tono-clasico-21-vals-del-cometa",
       "nombre": "Vals del cometa",
       "categoria": "Clásico",
@@ -3246,6 +3294,16 @@
       "duracion_seg": 3.0
     },
     {
+      "id": "notif-notificaciones-95-destello-de-enero",
+      "nombre": "Destello de enero",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-95-destello-de-enero.mp3",
+      "miniatura": null,
+      "tamano_bytes": 48945,
+      "duracion_seg": 3.0
+    },
+    {
       "id": "notif-notificaciones-74-destello-de-escarcha",
       "nombre": "Destello de escarcha",
       "categoria": "Notificaciones",
@@ -3384,6 +3442,16 @@
       "miniatura": null,
       "tamano_bytes": 58558,
       "duracion_seg": 3.6
+    },
+    {
+      "id": "notif-notificaciones-96-eco-del-primer-sol",
+      "nombre": "Eco del primer sol",
+      "categoria": "Notificaciones",
+      "tipo": "notificacion",
+      "url": "assets/tonos/notificaciones-96-eco-del-primer-sol.mp3",
+      "miniatura": null,
+      "tamano_bytes": 61902,
+      "duracion_seg": 3.8
     },
     {
       "id": "notif-notificaciones-80-estrella-de-navidad",
